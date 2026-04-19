@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Sensitive
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db

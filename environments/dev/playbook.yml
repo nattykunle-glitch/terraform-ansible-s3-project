@@ -1,0 +1,8 @@
+- name: Install AWS CLI
+  apt:
+    name: awscli
+    state: present
+    update_cache: yes
+
+- name: Download website from S3
+  command: aws s3 cp s3://tech3-ayokunle-ansible-001/index.html /var/www/html/index.html
